@@ -33,11 +33,11 @@
 <p align="center"><sub>Free · Windows 10 &amp; 11 · installs in about a minute</sub></p>
 
 <p align="center">
-  <a href="https://github.com/Vkandil/dictum/raw/main/docs/media/dictum-launch.mp4">
+  <a href="https://github.com/user-attachments/assets/b1c0493c-e226-4aaa-aded-1eedee0fa6e4">
     <img src="docs/media/dictum-launch-poster.jpg" alt="Watch the Dictum film (0:50, sound on)" width="100%" />
   </a>
   <br />
-  <sub><a href="https://github.com/Vkandil/dictum/raw/main/docs/media/dictum-launch.mp4"><b>▶ Watch the 50-second film</b></a> (sound on).</sub>
+  <sub><a href="https://github.com/user-attachments/assets/b1c0493c-e226-4aaa-aded-1eedee0fa6e4"><b>▶ Watch the 50-second film</b></a> (sound on).</sub>
 </p>
 
 > [!IMPORTANT]
