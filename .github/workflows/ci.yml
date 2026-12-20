@@ -3,7 +3,19 @@ name: Windows CI
 on:
   push:
     branches: [main]
+    paths:
+      # Documentation-only changes (README, docs/, media) don't need a Windows build.
+      # docs/licenses/ ships inside the installer, so it still runs the checks.
+      - "**"
+      - "!**.md"
+      - "!docs/**"
+      - "docs/licenses/**"
   pull_request:
+    paths:
+      - "**"
+      - "!**.md"
+      - "!docs/**"
+      - "docs/licenses/**"
 
 jobs:
   test:

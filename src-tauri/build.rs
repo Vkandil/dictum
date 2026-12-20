@@ -3,7 +3,13 @@ fn main() {
     // Copy it into a predictable resource directory for both NSIS and MSI installations.
     if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("windows") {
         let out = std::path::PathBuf::from(std::env::var("OUT_DIR").expect("Cargo OUT_DIR"));
-        let profile = out.ancestors().nth(3).expect("Cargo profile directory");
+        // OUT_DIR is <profile>/build/<pkg>-<hash>/out before Cargo 1.100 and
+        // <profile>/build/<pkg>/<hash>/out since, so look for the build/ directory.
+        let profile = out
+            .ancestors()
+            .find(|dir| dir.file_name() == Some(std::ffi::OsStr::new("build")))
+            .and_then(std::path::Path::parent)
+            .expect("Cargo profile directory");
         let runtime = std::path::PathBuf::from(std::env::var("CARGO_MANIFEST_DIR").unwrap())
             .join("native-runtime");
         std::fs::create_dir_all(&runtime).expect("native runtime directory");
