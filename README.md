@@ -32,6 +32,14 @@
 
 <p align="center"><sub>Free · Windows 10 &amp; 11 · installs in about a minute</sub></p>
 
+<p align="center">
+  <a href="https://github.com/Vkandil/dictum/blob/main/docs/media/dictum-launch.mp4" title="Watch the Dictum presentation video">
+    <img src="docs/media/dictum-launch-poster.jpg" width="360" alt="Dictum presentation video: click to play" />
+  </a>
+  <br />
+  <sub><a href="https://github.com/Vkandil/dictum/blob/main/docs/media/dictum-launch.mp4">▶ Watch the 50-second presentation video</a></sub>
+</p>
+
 > [!IMPORTANT]
 > Dictum is a Windows-only desktop application. The supported target is 64-bit Windows 10 or Windows 11. The repository intentionally does not build or publish packages for other operating systems.
 

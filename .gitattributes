@@ -6,3 +6,5 @@
 *.pdb binary
 *.exe binary
 *.msi binary
+*.jpg binary
+*.mp4 binary
