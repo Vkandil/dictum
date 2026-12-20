@@ -33,9 +33,11 @@
 <p align="center"><sub>Free · Windows 10 &amp; 11 · installs in about a minute</sub></p>
 
 <p align="center">
-  <img src="docs/media/dictum-launch-preview.webp" width="400" alt="Dictum presentation video: hold a shortcut, speak, and polished text appears wherever you type" />
+  <a href="https://github.com/Vkandil/dictum/raw/main/docs/media/dictum-launch.mp4">
+    <img src="docs/media/dictum-launch-poster.jpg" alt="Watch the Dictum film (0:50, sound on)" width="100%" />
+  </a>
   <br />
-  <sub>Silent preview. <a href="https://github.com/Vkandil/dictum/raw/main/docs/media/dictum-launch.mp4">Download the full video with sound</a> (MP4, 50 s, 7.4 MB).</sub>
+  <sub><a href="https://github.com/Vkandil/dictum/raw/main/docs/media/dictum-launch.mp4"><b>▶ Watch the 50-second film</b></a> (sound on).</sub>
 </p>
 
 > [!IMPORTANT]
